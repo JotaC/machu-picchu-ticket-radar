@@ -2,15 +2,15 @@
   "version": 2,
   "alerts": {
     "A20260722182542334A11": {
-      "lastCheckedAt": "2026-12-28T02:57:19.330Z",
-      "targetDate": "2026-12-28",
+      "lastCheckedAt": "2026-12-28T11:02:00.300Z",
+      "targetDate": "2026-12-29",
       "availableKeys": [],
       "allRoutesFailed": true,
       "frequencyMinutes": 10
     },
     "A202607222113393CC348": {
-      "lastCheckedAt": "2026-12-28T02:57:19.330Z",
-      "targetDate": "2026-12-28",
+      "lastCheckedAt": "2026-12-28T11:02:00.300Z",
+      "targetDate": "2026-12-29",
       "availableKeys": [],
       "allRoutesFailed": true,
       "frequencyMinutes": 5
